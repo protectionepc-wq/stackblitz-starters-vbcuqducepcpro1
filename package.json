@@ -1,7 +1,21 @@
 {
-  "name": "node-starter",
+  "name": "epc-pro",
   "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "EPC Pro — suivi des chantiers de pose et depose de filets de securite",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "vite": "^8.2.0"
   }
 }

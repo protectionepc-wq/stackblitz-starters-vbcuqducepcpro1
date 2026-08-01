@@ -1,2 +1,7 @@
 node_modules
 .env
+dist
+*.local
+
+# Sauvegarde de production : données clients + liens de stockage signés
+src/data/backup.json
