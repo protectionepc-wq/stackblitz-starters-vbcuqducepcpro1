@@ -24,7 +24,7 @@ Abdel MAYOUF
 Responsable technique
 EPC PRO – Filets de sécurité anti-chute : pose, location, dépose
 31 rue du Parc – 69500 Bron
-Tél. : [à compléter] – a.mayouf@epc-pro.fr
+Tél. : 06 15 30 39 35 – a.mayouf@epc-pro.fr
 www.epcpro.fr
 ```
 
@@ -123,7 +123,7 @@ Objet : Mise en demeure de payer – Facture n° [N°] – Chantier [Nom]
 > Par la présente, nous vous mettons en demeure de nous régler sous **8 jours** à compter de la réception de ce courrier :
 >
 > - le principal : [montant] € TTC ;
-> - les pénalités de retard prévues par nos conditions générales de vente, au taux de [taux des CGV] %, dues à compter du [lendemain de l'échéance] (article L441-10 du Code de commerce) ;
+> - les pénalités de retard au taux d'intérêt de la Banque centrale européenne majoré de 10 points, soit [taux] %, dues à compter du [lendemain de l'échéance] jusqu'au complet paiement (article L441-10 du Code de commerce) ;
 > - l'indemnité forfaitaire pour frais de recouvrement de 40 € (articles L441-10 et D441-5 du Code de commerce).
 >
 > Ce courrier vaut mise en demeure au sens de l'article 1344 du Code civil.
@@ -138,7 +138,7 @@ Objet : Mise en demeure de payer – Facture n° [N°] – Chantier [Nom]
 > PJ : facture n° [N°], devis accepté [et bon de commande], copies des relances
 
 **Avant envoi :**
-- reprendre le taux des pénalités indiqué dans les CGV du 01/07/2026 ;
+- calculer le taux : taux de refinancement de la BCE en vigueur au 1er janvier (échéance au 1er semestre) ou au 1er juillet (échéance au 2nd semestre), plus 10 points. Le taux se vérifie sur le site de la Banque de France ;
 - vérifier sur Pappers que le client n'est pas en procédure collective : dans ce cas, pas de mise en demeure, il faut déclarer la créance au mandataire ;
 - pour un chantier en sous-traitance déclarée, la loi n° 75-1334 ouvre aussi l'action directe ou le paiement direct auprès du maître d'ouvrage.
 
