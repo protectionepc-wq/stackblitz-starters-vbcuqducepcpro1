@@ -35,7 +35,7 @@ Djila MAYOUF
 Présidente
 EPC PRO – Filets de sécurité anti-chute : pose, location, dépose
 31 rue du Parc – 69500 Bron
-Tél. : [à compléter] – contact@epc-pro.fr
+Tél. : 04 22 91 66 96 – contact@epc-pro.fr
 www.epcpro.fr
 ```
 
